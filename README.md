@@ -84,6 +84,8 @@ Think: “Buy me the best noise-cancelling headphones under $300 that ship in 2 
 
 ---
 
+- **[IMBA Wallet Agent API & MCP](https://github.com/IMBAwallet/agent-mcp)** – MIT-licensed MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) and OpenAPI 3.0.3 for autonomous virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards with zero crypto-withdrawal endpoints.
+
 ## Case Studies & Real-World Examples
 
 ### Consumer-Facing Agentic Commerce
