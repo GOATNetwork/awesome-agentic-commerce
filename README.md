@@ -103,6 +103,7 @@ Think: “Buy me the best noise-cancelling headphones under $300 that ship in 2 
 - **[Sephora Digital Beauty Consultant](https://www.sephora.com/beauty/virtual-artist)** — In-store/app agents scan skin tone/products and autonomously suggest routines + virtual try-ons with real-time personalization.
 - **[H&M AI-Powered Retail Optimization](https://ctomagazine.com/ai-at-hm-the-tech-strategy-behind-its-transformation/)** — AI agents analyze customer interactions and sales data, delivering personalized outreach and inventory optimization. Reported improvements in basket size and conversion rates.
 - **[eBay Mercury Platform](https://tech.ebayinc.com/)** — Real-time personalized shopping guidance and recommendation agents that act across browsing sessions.
+- **[ReMynd](https://remyndai.com)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Protocols & Infrastructure
 
