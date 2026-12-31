@@ -80,6 +80,7 @@ Think: “Buy me the best noise-cancelling headphones under $300 that ship in 2 
 - **Protocol layer** (e.g. Agentic Commerce Protocol proposals)
 - **[Agent Payments Landscape](https://github.com/goodmeta/agent-payments-landscape)** – Living comparison of AP2, ACP, x402, MPP, and UCP across authorization, commerce, and settlement layers. Verified sources, protocol stack diagram.
 - **[Agent Verifier](https://github.com/goodmeta/agent-verifier)** – Spending verification for AI agents. Policy-based constraints, AP2 mandate validation, and budget enforcement. TypeScript, npm published.
+- **[Sato Agent](https://github.com/satohubai/sato-agent/blob/v0.8.0/docs/sell.md)** – A CLI for buying API results in USDC or charging per request over x402. Sellers supply a compatible facilitator.
 - **[Add your favorite tool here via PR!](#contributing)**
 
 ---
